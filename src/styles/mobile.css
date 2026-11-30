@@ -284,6 +284,100 @@
   .artists-carousel-section .carousel-track {
     padding-bottom: 8rem;
   }
+
+  /* --- Ajustes da Página de Track --- */
+
+  .album-layout-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    gap: 1.5rem;
+  }
+
+  /* Comandos primeiro, título logo abaixo */
+  .album-layout-grid .album-header-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+    order: 0;
+  }
+
+  .album-layout-grid .album-actions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    order: -1;
+  }
+
+  .album-layout-grid .album-title-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    order: 0;
+  }
+
+  .album-layout-grid .album-title-group h1 {
+    text-align: center;
+  }
+
+  .album-layout-grid .album-title-group .album-artist {
+    text-align: center;
+  }
+
+  /* Botão circular de letra */
+  .album-layout-grid .mobile-lyrics-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    padding: 0;
+    margin: 0;
+    flex: 0 0 42px;
+    border-radius: 50%;
+  }
+
+  /* Informações abaixo do cabeçalho */
+  .album-layout-grid .album-info-section {
+    order: 1;
+    width: 100%;
+  }
+
+  /* Letra fechada inicialmente no mobile */
+  .album-layout-grid .track-lyrics-section.has-lyrics {
+    display: none;
+    order: 2;
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    margin-top: 0;
+  }
+
+  /* Letra aberta pelo botão */
+  .album-layout-grid.lyrics-open .track-lyrics-section.has-lyrics {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-top: 1.5rem;
+  }
+
+  /* Faixas instrumentais não exibem seção de letra no mobile */
+  .album-layout-grid .track-lyrics-section.no-lyrics {
+    display: none;
+  }
 }
 
 @media (max-width: 768px) {

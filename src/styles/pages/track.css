@@ -194,4 +194,9 @@
   .track-lyrics-section::-webkit-scrollbar {
     display: none;
   }
+
+  /* Botão de letra: aparece somente no mobile */
+  .mobile-lyrics-toggle {
+    display: none;
+  }
 }
