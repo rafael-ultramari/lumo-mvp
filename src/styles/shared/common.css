@@ -1,4 +1,3 @@
-
 /* src/styles/shared/common.css */
 
 /* Fundos compartilhados das páginas de artista, álbum e faixa */
@@ -58,7 +57,7 @@
 
 /* Posicionamento nas páginas de álbum e faixa */
 .album-content-wrapper > .back-button {
-  left: calc(10% - 60px);
+  left: -60px;
 }
 
 /* Separador dos metadados */
