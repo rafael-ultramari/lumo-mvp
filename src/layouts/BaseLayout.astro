@@ -73,9 +73,11 @@ const canonicalURL = new URL(pathname, baseUrl);
         <img src="https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/label_lumo_transparent.png" alt="LUMO" />
       </a>
       
-      <div class="mobile-search-bar">
-        <input type="text" placeholder="Search..." />
-      </div>
+      {false && (
+        <div class="mobile-search-bar">
+          <input type="text" placeholder="Search..." />
+        </div>
+      )}
 
       <nav class="desktop-menu">
         <a href="/">{t.home}</a>
@@ -83,19 +85,21 @@ const canonicalURL = new URL(pathname, baseUrl);
         <a href="/artists">{t.artists}</a>
         <a href="/albums">{t.albums}</a>
         <a href="/tracks">{t.tracks}</a>
-        <a href="/videos">{t.videos}</a>
-        <a href="/about">{t.about}</a>
       </nav>
 
       <div class="header-right">
-        <div class="desktop-search-bar">
-          <input type="text" placeholder="Search..." />
-        </div>
+        {false && (
+          <div class="desktop-search-bar">
+            <input type="text" placeholder="Search..." />
+          </div>
+        )}
 
-        <div class="lang-switcher">
-          <a href="/" aria-label="English">EN</a>
-          <a href="/pt/" aria-label="Português">PT</a>
-        </div>
+        {false && (
+          <div class="lang-switcher">
+            <a href="/" aria-label="English">EN</a>
+            <a href="/pt/" aria-label="Português">PT</a>
+          </div>
+        )}
         
         <button id="menu-toggle" class="hamburger-btn" aria-label="Menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28">
@@ -116,8 +120,6 @@ const canonicalURL = new URL(pathname, baseUrl);
           <a href="/artists">{t.artists}</a>
           <a href="/albums">{t.albums}</a>
           <a href="/tracks">{t.tracks}</a>
-          <a href="/videos">{t.videos}</a>
-          <a href="/about">{t.about}</a>
         </nav>
       </div>
     </div>
