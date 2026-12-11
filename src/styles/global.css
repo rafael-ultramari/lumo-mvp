@@ -40,10 +40,27 @@ nav.desktop-menu a { color: rgba(255, 255, 255, 0.6); text-decoration: none; fon
 .hamburger-btn { display: none; background: none; border: none; color: #fff; cursor: pointer; padding: 0.5rem; }
 .mobile-menu-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.98); z-index: 2000; display: flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transition: opacity 0.3s ease; }
 .mobile-menu-overlay.active { opacity: 1; pointer-events: auto; }
-.mobile-menu-content { position: relative; text-align: center; }
+.mobile-menu-content {
+  position: relative;
+  width: min(80vw, 320px);
+  text-align: left;
+}
 .close-btn { position: absolute; top: -3rem; right: 0; background: none; border: none; color: #fff; font-size: 3rem; cursor: pointer; line-height: 1; }
-.mobile-nav-links { display: flex; flex-direction: column; gap: 1.5rem; }
-.mobile-nav-links a { color: #fff; text-decoration: none; font-size: 2rem; text-transform: uppercase; font-family: 'Playfair Display', serif; }
+.mobile-nav-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+  width: 100%;
+}
+.mobile-nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.6rem;
+  text-transform: uppercase;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 0.04em;
+}
 
 .logo img {
   height: 40px;
