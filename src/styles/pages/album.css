@@ -105,7 +105,7 @@
 
   /* Estrutura e espaçamentos */
   .album-hero-container {
-    padding-top: 37.5px;
+    padding-top: 30px;
     padding-bottom: 37.5px;
   }
 
@@ -121,7 +121,7 @@
 
   /* Título */
   .album-layout-grid .album-title-group h1 {
-    font-size: 3.75rem;
+    font-size: 3rem;
     line-height: 1;
   }
 
