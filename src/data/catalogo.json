@@ -1085,11 +1085,12 @@
           ],
           "subgenero": [
             "Neurofunk",
-            "Liquidfunk"
+            "Liquidfunk",
+            "Darkstep"
           ],
           "foto": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/artist_ghostline.jpg",
-          "totalAlbuns": 1,
-          "totalFaixas": 5,
+          "totalAlbuns": 2,
+          "totalFaixas": 10,
           "albuns": [
             {
               "title": "Terminal Velocity",
@@ -1244,11 +1245,127 @@
                 "track_ghostline_system-link",
                 "track_ghostline_burn-the-code"
               ],
-              "tracks": [],
-              "isVisible": false,
-              "genero": [],
-              "subgenero": [],
-              "totalDuration": "0:00",
+              "tracks": [
+                {
+                  "title": "Crash Landing",
+                  "slug": "crash-landing",
+                  "duration": "05:27",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic"
+                  ],
+                  "track_subgenres": [
+                    "Neurofunk",
+                    "Industrial DnB"
+                  ],
+                  "descricao": {
+                    "en": "(Instrumental) The heavy impact of surviving the jump. The silence after the fall."
+                  },
+                  "lyrics": {
+                    "en": "Impact\r\nSystems down\r\nReboot\r\nStill alive\r\n\r\nThe grid is still here\r\nThe code still runs\r\nThought it would break\r\nThought it would burn\r\n\r\nBut the sun was a lie\r\nThe light was a trap\r\nLanded hard\r\nLanded wrong\r\nBut still here\r\nStill on\r\n\r\nNo time to heal\r\nNo time to rest\r\nThe signal hunts\r\nThe signal tracks\r\n\r\nStill here\r\nStill on\r\nStill running\r\n\r\nStill running"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_ghostline_crash-landing.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_ghostline_crash-landing.jpg"
+                },
+                {
+                  "title": "The Fissure",
+                  "slug": "the-fissure",
+                  "duration": "05:00",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic"
+                  ],
+                  "track_subgenres": [
+                    "Neurofunk",
+                    "Darkstep"
+                  ],
+                  "descricao": {
+                    "en": "A hidden crack beneath the surface. A way in or a way out, leading straight to the core."
+                  },
+                  "lyrics": {
+                    "en": "A crack\r\nWhere no crack should be\r\nA line of light\r\nIn the perfect machine\r\n\r\nFound the fissure\r\nIn the system wall\r\nFound the way\r\nTo burn it all\r\n\r\nSomething deeper\r\nSomething raw\r\nNot the surface\r\nNot the skin\r\nThe bones of code\r\nThe root within\r\n\r\nFound the source\r\nFound the door\r\nFound what they\r\nAre hiding for\r\n\r\nNever seen this deep before\r\nNever touched the wire\r\nThe code is breathing\r\nThe code is alive\r\n\r\nFound the fissure\r\nIn the system wall\r\nFound the way\r\nTo burn it all\r\n\r\nBurn it all"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_ghostline_the-fissure.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_ghostline_the-fissure.jpg"
+                },
+                {
+                  "title": "Overclock",
+                  "slug": "overclock",
+                  "duration": "05:09",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic"
+                  ],
+                  "track_subgenres": [
+                    "Neurofunk",
+                    "Modern DnB"
+                  ],
+                  "descricao": {
+                    "en": "(Instrumental) The system running at maximum speed. The aggressive, glitching sound of the hunt."
+                  },
+                  "lyrics": {
+                    "en": "They found the breach\r\nThey know the trace\r\nProtocol active\r\nBegin the chase\r\n\r\nOverclock\r\nOverdrive\r\nStay alive\r\nStay alive\r\n\r\nFaster now\r\nToo fast to think\r\nRun the limit\r\nPush the brink\r\n\r\nSystems red\r\nAll lines traced\r\nNo more room\r\nNo more space\r\n\r\nNo exit\r\nNo escape\r\nJust the chase\r\nJust the rate\r\n\r\nOverclock\r\nOverdrive\r\nStay alive\r\nStay alive\r\n\r\nOverclock\r\nOverdrive\r\nStay alive\r\nStay alive\r\n\r\nStay alive"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_ghostline_overclock.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_ghostline_overclock.jpg"
+                },
+                {
+                  "title": "System Link",
+                  "slug": "system-link",
+                  "duration": "04:05",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic"
+                  ],
+                  "track_subgenres": [
+                    "Liquidfunk",
+                    "Neurofunk"
+                  ],
+                  "descricao": {
+                    "en": "Connecting to the core. Not to escape, but to burn it all down. Sacrificing everything for freedom."
+                  },
+                  "lyrics": {
+                    "en": "Connection\r\nEstablished\r\nLink to the core\r\nLink to the source\r\n\r\nLines of light\r\nFlowing through\r\nThe architecture\r\nOf the truth\r\n\r\nSystem link\r\nFeel the code\r\nSystem link\r\nTake control\r\n\r\nEvery firewall\r\nEvery gate\r\nFalling now\r\nToo late\r\n\r\nSystem link\r\nFeel the code\r\nSystem link\r\nTake control\r\n\r\nTake control"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_ghostline_system-link.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_ghostline_system-link.jpg"
+                },
+                {
+                  "title": "Burn the Code",
+                  "slug": "burn-the-code",
+                  "duration": "04:50",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic"
+                  ],
+                  "track_subgenres": [
+                    "Neurofunk",
+                    "Darkstep"
+                  ],
+                  "descricao": {
+                    "en": "The final choice. Setting the simulation on fire with a single decision. No fear, no regret."
+                  },
+                  "lyrics": {
+                    "en": "Inject the payload\r\nCorrupt the stream\r\nErase the program\r\nKill the dream\r\n\r\nBurn the code\r\nWatch it fall\r\nBurn the code\r\nEnd it all\r\n\r\nThe system screams\r\nThe system fights\r\nBurning firewalls\r\nBlinding lights\r\n\r\nWorlds collapsing\r\nLayer by layer\r\nThe grid is dying\r\nThe signal fades\r\n\r\nSomething answers\r\nSomething wakes\r\nBeyond the code\r\nBeyond the gate\r\n\r\nBurn the code\r\nWatch it fall\r\nBurn the code\r\nEnd it all\r\n\r\nBurn the code\r\nWatch it fall\r\nBurn the code\r\nEnd it all\r\n\r\nBurn the code\r\nWatch it fall\r\nBurn the code\r\nEnd it all"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_ghostline_burn-the-code.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_ghostline_burn-the-code.jpg"
+                }
+              ],
+              "isVisible": true,
+              "genero": [
+                "Electronic"
+              ],
+              "subgenero": [
+                "Neurofunk",
+                "Darkstep"
+              ],
+              "totalDuration": "24:31",
               "capa": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/album_ghostline_burn-the-code.jpg"
             },
             {
@@ -2175,6 +2292,201 @@
           ]
         },
         {
+          "nome": "Overload Circuit",
+          "slug": "overload-circuit",
+          "descricao": {
+            "en": "A sonic phenomenon, not a person. It is the sound of a system receiving more information than it can process, the moment when the physical laws of reality break down after the passage of the colonizer. Entirely instrumental, it represents the collapse of logic, the distortion of the real, and the desperate, failing attempt of machines to correct themselves. This is the heaviest project in the catalog, blending industrial metalstep, slowed DnB, and breakbeat metal. It features distorted guitars, broken drums, and heavy glitches. There are no words because machines do not speak; they process, they glitch, and they die. It is the sound of the apocalypse filtered through a dying hard drive."
+          },
+          "label": "ul7r4",
+          "genero": [
+            "Electronic",
+            "Metal"
+          ],
+          "subgenero": [
+            "Instrumental",
+            "Industrial Metal"
+          ],
+          "foto": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/artist_overload-circuit.jpg",
+          "totalAlbuns": 1,
+          "totalFaixas": 6,
+          "albuns": [
+            {
+              "title": "Hard Reboot",
+              "slug": "hard-reboot",
+              "artistRef": "overload-circuit",
+              "releaseYear": "2026",
+              "descricao": {
+                "en": "The complete collapse and attempted resurrection of a system. The initial shutdown gives way to an agonizing overload of information, physical anomalies, and a violent fracture. It all falls into static, followed by an uncertain attempt to restart. The silence that follows is the only answer to the question: did the reboot work?"
+              },
+              "tracksList": [
+                "track_overload-circuit_shutting-down",
+                "track_overload-circuit_overload",
+                "track_overload-circuit_anomaly",
+                "track_overload-circuit_fracture",
+                "track_overload-circuit_collapse",
+                "track_overload-circuit_hard-reboot"
+              ],
+              "tracks": [
+                {
+                  "title": "Shutting Down",
+                  "slug": "shutting-down",
+                  "duration": "03:58",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Metal"
+                  ],
+                  "track_subgenres": [
+                    "Industrial Metal",
+                    "Ambient",
+                    "Instrumental"
+                  ],
+                  "descricao": {
+                    "en": "The first flicker. The lights go out one by one. Not with a scream—with a whimper. And then the silence."
+                  },
+                  "lyrics": {
+                    "en": "[Instrumental]"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_overload-circuit_shutting-down.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_overload-circuit_shutting-down.jpg"
+                },
+                {
+                  "title": "Overload",
+                  "slug": "overload",
+                  "duration": "03:27",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Metal"
+                  ],
+                  "track_subgenres": [
+                    "Breakbeat Metal",
+                    "Industrial",
+                    "Instrumental"
+                  ],
+                  "descricao": {
+                    "en": "Too much. Too fast. The circuits burn. The machine tries to hold, and the machine breaks."
+                  },
+                  "lyrics": {
+                    "en": "[Instrumental]"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_overload-circuit_overload.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_overload-circuit_overload.jpg"
+                },
+                {
+                  "title": "Anomaly",
+                  "slug": "anomaly",
+                  "duration": "03:44",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Metal"
+                  ],
+                  "track_subgenres": [
+                    "Glitch",
+                    "Industrial Metal",
+                    "Instrumental"
+                  ],
+                  "descricao": {
+                    "en": "Something that should not exist. A reading that makes no sense. The system tries to process it, and fails."
+                  },
+                  "lyrics": {
+                    "en": "[Instrumental]"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_overload-circuit_anomaly.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_overload-circuit_anomaly.jpg"
+                },
+                {
+                  "title": "Fracture",
+                  "slug": "fracture",
+                  "duration": "02:27",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Metal"
+                  ],
+                  "track_subgenres": [
+                    "Breakbeat Metal",
+                    "Noise",
+                    "Instrumental"
+                  ],
+                  "descricao": {
+                    "en": "A crack in the metal. The sound of something breaking that was never meant to break. The pieces scatter."
+                  },
+                  "lyrics": {
+                    "en": "[Instrumental]"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_overload-circuit_fracture.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_overload-circuit_fracture.jpg"
+                },
+                {
+                  "title": "Collapse",
+                  "slug": "collapse",
+                  "duration": "03:28",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Metal"
+                  ],
+                  "track_subgenres": [
+                    "Industrial Metal",
+                    "Darkstep",
+                    "Instrumental"
+                  ],
+                  "descricao": {
+                    "en": "The last breath of the machine. The final pulse. Everything that was becomes static. And then nothing."
+                  },
+                  "lyrics": {
+                    "en": "[Instrumental]"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_overload-circuit_collapse.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_overload-circuit_collapse.jpg"
+                },
+                {
+                  "title": "Hard Reboot",
+                  "slug": "hard-reboot",
+                  "duration": "04:55",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Metal"
+                  ],
+                  "track_subgenres": [
+                    "Slowed DnB",
+                    "Industrial Metal",
+                    "Instrumental"
+                  ],
+                  "descricao": {
+                    "en": "A flicker. A spark. The system tries again. Not because it wants to, but because it was built to."
+                  },
+                  "lyrics": {
+                    "en": "[Instrumental]"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_overload-circuit_hard-reboot.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_overload-circuit_hard-reboot.jpg"
+                }
+              ],
+              "isVisible": true,
+              "genero": [
+                "Electronic",
+                "Metal"
+              ],
+              "subgenero": [
+                "Instrumental",
+                "Industrial Metal"
+              ],
+              "totalDuration": "21:59",
+              "capa": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/album_overload-circuit_hard-reboot.jpg"
+            }
+          ]
+        },
+        {
           "nome": "RIFT",
           "slug": "rift",
           "descricao": {
@@ -2967,11 +3279,12 @@
             "Progressive Metal",
             "Alternative Metal",
             "Progressive Rock",
-            "Math Rock"
+            "Math Rock",
+            "Post-Metal"
           ],
           "foto": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/artist_trace.jpg",
-          "totalAlbuns": 3,
-          "totalFaixas": 15,
+          "totalAlbuns": 4,
+          "totalFaixas": 21,
           "albuns": [
             {
               "title": "What I Chose",
@@ -3403,11 +3716,149 @@
                 "track_trace_civil-war",
                 "track_trace_open-file"
               ],
-              "tracks": [],
-              "isVisible": false,
-              "genero": [],
-              "subgenero": [],
-              "totalDuration": "0:00",
+              "tracks": [
+                {
+                  "title": "The Question",
+                  "slug": "the-question",
+                  "duration": "03:59",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Progressive Metal",
+                    "Math Rock"
+                  ],
+                  "descricao": {
+                    "en": "He is at the bottom of the excavation. The dust has settled. And the only thing he has left is the question."
+                  },
+                  "lyrics": {
+                    "en": "Back to the ruins, back to the stones\r\nBack to the place where the unknown is known\r\nEuphoria faded, the cheering is done\r\nNow comes the work, now comes the question\r\n\r\nNot just what was here\r\nBut what happened to it\r\nNot just who lived here\r\nBut how they fell\r\n\r\nThe question turns from wonder to why\r\nThe question burns beneath the sky\r\nA city stood, a city died\r\nAnd something here won't let it hide\r\n\r\nThe walls have secrets in their cracks\r\nThe floors have stories in their tracks\r\nA civilization torn apart\r\nBy something waiting in the dark\r\n\r\nThe question turns from wonder to why\r\nThe question burns beneath the sky\r\nA city stood, a city died\r\nAnd something here won't let it hide\r\n\r\nThe search for answers has begun"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_trace_the-question.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_trace_the-question.jpg"
+                },
+                {
+                  "title": "Mass Grave",
+                  "slug": "mass-grave",
+                  "duration": "06:09",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Post-Metal",
+                    "Funeral Doom"
+                  ],
+                  "descricao": {
+                    "en": "He stands at the edge. Looks down. Then he kneels. And he stays there for a long time. When he gets up, he does not look back."
+                  },
+                  "lyrics": {
+                    "en": "Beneath the foundations, below the stones\r\nA deeper layer of remains and bones\r\nNot scattered, not random, not nature's design\r\nArranged in a pattern, aligned in a line\r\n\r\nSkulls too many to count in the pit\r\nLimbs intertwined in a silent submit\r\nNo markers, no names, no rites for the dead\r\nJust the weight of the earth on the words unsaid\r\n\r\nMass grave, mass grave\r\nThe silence that the dead engrave\r\nMass grave, mass grave\r\nA story that the ground won't save\r\n\r\nThe fractures match a violent end\r\nNo healing, no defense\r\nSomething struck them where they stood\r\nAnd left them in the trench\r\n\r\nMass grave, mass grave\r\nThe silence that the dead engrave\r\nMass grave, mass grave\r\nA story that the ground won't save\r\n\r\nThe ground won't save"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_trace_mass-grave.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_trace_mass-grave.jpg"
+                },
+                {
+                  "title": "Official Records",
+                  "slug": "official-records",
+                  "duration": "05:03",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Progressive Metal",
+                    "Alternative Metal"
+                  ],
+                  "descricao": {
+                    "en": "The pages are stacked on the table. He reads them one by one. And with every page, the story becomes clearer — and more wrong."
+                  },
+                  "lyrics": {
+                    "en": "Files recovered from the dust\r\nMemos from the months before\r\nEvacuation orders signed\r\nBut never reached the eastern shore\r\n\r\nCouncil meetings, arguments\r\nFactions forming, breaking fast\r\nSomeone warned of what would come\r\nSomeone dismissed it as the past\r\n\r\nOfficial records paint a picture\r\nOf a government that lost its way\r\nOfficial records tell a story\r\nOf a people told to stay and pray\r\n\r\nSupplies diverted to the north\r\nLeaving nothing for the south\r\nPromises of reinforcement\r\nDied upon a speaker's mouth\r\n\r\nOfficial records paint a picture\r\nOf a government that lost its way\r\nOfficial records tell a story\r\nOf a people told to stay and pray\r\n\r\nStay and pray"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_trace_official-records.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_trace_official-records.jpg"
+                },
+                {
+                  "title": "Case Notes",
+                  "slug": "case-notes",
+                  "duration": "05:49",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Post-Metal",
+                    "Alternative Metal"
+                  ],
+                  "descricao": {
+                    "en": "He turns the page. The handwriting is tight. Hurried. He reads a line. Then another. Then he stops. And stares at the wall."
+                  },
+                  "lyrics": {
+                    "en": "Day one, the first arrivals came\r\nBurns across the arms and face\r\nA mother holding what remained\r\nA child who could not speak the pain\r\n\r\nDay three, the beds were full\r\nThe hallway lined with makeshift care\r\nThe doctor wrote between the deaths\r\nA journal of despair\r\n\r\nThese are the hands that held the dying\r\nThese are the eyes that saw the end\r\nThese are the words of one who witnessed\r\nWhat no one should ever have to attend\r\n\r\nDay seven, nothing left to do\r\nThe water gone, the power too\r\nThe doctor wrote a final line\r\nA question that the dead define\r\n\r\nThe last page torn, the rest is ash\r\nNo name preserved, no photograph\r\nJust the record of a slow collapse\r\nJust the silence that the dying left\r\n\r\nThese are the hands that held the dying\r\nThese are the eyes that saw the end\r\nThese are the words of one who witnessed\r\nWhat no one should ever have to attend\r\n\r\nThese are the hands\r\nThese are the eyes\r\nThese are the words\r\nOf the dead\r\n\r\nThe journal ends"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_trace_case-notes.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_trace_case-notes.jpg"
+                },
+                {
+                  "title": "Civil War",
+                  "slug": "civil-war",
+                  "duration": "04:30",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Progressive Metal",
+                    "Math Rock"
+                  ],
+                  "descricao": {
+                    "en": "The conclusion is too clean. He writes it down. Then crosses it out. It does not hold."
+                  },
+                  "lyrics": {
+                    "en": "Evidence points to internal collapse\r\nFactions divided, the unity snaps\r\nBrothers against brothers, the oldest of wars\r\nA planet that bled from its own scars\r\n\r\nCivil war, the obvious cause\r\nCivil war, the closing of doors\r\nCivil war, the theory fits\r\nThe theory fits\r\n\r\nThe government fractured, the orders confused\r\nSupplies hoarded, the people refused\r\nA civilization that turned on itself\r\nLeft its own bodies on its own shelf\r\n\r\nCivil war, the obvious cause\r\nCivil war, the closing of doors\r\nCivil war, the theory fits\r\nThe theory fits\r\n\r\nThe medical records describe the burns\r\nBut burns that no known weapon earns\r\nThe mass grave shows a single strike\r\nNot scattered fights, not random spikes\r\n\r\nCivil war, the obvious cause\r\nCivil war, the closing of doors\r\nCivil war, the theory fits\r\nThe theory fits\r\n\r\nCivil war\r\nThe obvious cause\r\nCivil war\r\nThe closing of doors\r\n\r\nCivil war?"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_trace_civil-war.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_trace_civil-war.jpg"
+                },
+                {
+                  "title": "Open File",
+                  "slug": "open-file",
+                  "duration": "03:44",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Progressive Rock",
+                    "Post-Metal"
+                  ],
+                  "descricao": {
+                    "en": "He closes the folder. Puts it in his bag. He knows he will not solve this. But he also knows he cannot leave it behind."
+                  },
+                  "lyrics": {
+                    "en": "Preliminary findings sent\r\nTo the home world, to the desk\r\nEvidence of violent end\r\nA civilization put to rest\r\n\r\nThe theory holds, the theory stands\r\nA war within, internal hands\r\nThe data points, the bones, the burns\r\nA story that the ground confirms\r\n\r\nThe file is open, the case is not closed\r\nThe file is open, a question still posed\r\nThe answer is almost, the answer is near\r\nBut something is missing, something unclear\r\n\r\nA detail lingers in the dust\r\nA shadow that resists the trust\r\nThe burns, the single strike, the grave\r\nA pattern that the mind can't save\r\n\r\nThe file is open, the case is not closed\r\nThe file is open, a question still posed\r\nThe answer is almost, the answer is near\r\nBut something is missing, something unclear\r\n\r\nThe file is open"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_trace_open-file.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_trace_open-file.jpg"
+                }
+              ],
+              "isVisible": true,
+              "genero": [
+                "Rock"
+              ],
+              "subgenero": [
+                "Progressive Metal",
+                "Post-Metal"
+              ],
+              "totalDuration": "29:14",
               "capa": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/album_trace_open-file.jpg"
             },
             {
@@ -4020,11 +4471,12 @@
             "Spacesynth",
             "Industrial Metal",
             "Symphonic Metal",
-            "Darkwave"
+            "Darkwave",
+            "Aggressive Techno"
           ],
           "foto": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/artist_x3n0.jpg",
-          "totalAlbuns": 4,
-          "totalFaixas": 26,
+          "totalAlbuns": 5,
+          "totalFaixas": 33,
           "albuns": [
             {
               "title": "COLONIZE",
@@ -4763,11 +5215,180 @@
                 "track_x3n0_extinction",
                 "track_x3n0_no-one-left"
               ],
-              "tracks": [],
-              "isVisible": false,
-              "genero": [],
-              "subgenero": [],
-              "totalDuration": "0:00",
+              "tracks": [
+                {
+                  "title": "Intro",
+                  "slug": "intro",
+                  "duration": "01:22",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Dark Ambient",
+                    "Horror",
+                    "Instrumental"
+                  ],
+                  "descricao": {
+                    "en": "A sirene de ataque. Quatro pulsos. A guitarra sobe do vazio. O som do extermínio começando."
+                  },
+                  "lyrics": {
+                    "en": "[Instrumental — special siren montage]"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_intro.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_intro.jpg"
+                },
+                {
+                  "title": "The Hunt Begins",
+                  "slug": "the-hunt-begins",
+                  "duration": "05:29",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Industrial Metal",
+                    "Aggressive Techno"
+                  ],
+                  "descricao": {
+                    "en": "They marked the doors before dawn. A quiet sign no one was meant to see. The hunt begins."
+                  },
+                  "lyrics": {
+                    "en": "They marked the doors before the morning came\r\nA quiet sign no one was meant to see\r\nThe ones who knew were already gone\r\nThe ones who stayed had nowhere left to flee\r\n\r\nThe sound of wings\r\nThe shadow on the ground\r\nThe silence before\r\nThe first is found\r\n\r\nThe hunt begins\r\nNo one escapes\r\nThe hunt begins\r\nWe are already behind you\r\n\r\nThe ones who face the light die standing\r\nThe ones who hide die tired on their knees\r\nThe ash will mix with what remains\r\nAnd no one will remember what was here\r\n\r\nThe hunt begins\r\nNo one escapes\r\nThe hunt begins\r\nWe are already behind you"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_the-hunt-begins.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_the-hunt-begins.jpg"
+                },
+                {
+                  "title": "No Mercy",
+                  "slug": "no-mercy",
+                  "duration": "02:52",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Industrial Metal",
+                    "Speed Metal"
+                  ],
+                  "descricao": {
+                    "en": "No pause. No prayer. No pardon. No grace. The only mercy is the final sound."
+                  },
+                  "lyrics": {
+                    "en": "They ask for mercy with their hands in the air\r\nThey ask for mercy with their backs on the ground\r\nThe only answer is the sound of steel\r\nThe only mercy is the final sound\r\n\r\nNo pause\r\nNo prayer\r\nNo pardon\r\nNo grace\r\n\r\nNo mercy for the fallen\r\nNo mercy for the weak\r\nNo mercy for the ones who thought\r\nThat mercy was for them\r\n\r\nThe children learn the lesson young\r\nThe elders learn it when they fall\r\nMercy is a word the conquered use\r\nAnd the conqueror does not know at all\r\n\r\nNo mercy for the fallen\r\nNo mercy for the weak\r\nNo mercy for the ones who thought\r\nThat mercy was for them\r\n\r\nNo mercy\r\nNo mercy"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_no-mercy.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_no-mercy.jpg"
+                },
+                {
+                  "title": "Blood in the Streets",
+                  "slug": "blood-in-the-streets",
+                  "duration": "03:24",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Industrial Metal",
+                    "Aggressive Techno"
+                  ],
+                  "descricao": {
+                    "en": "The asphalt drinks what the bodies spill. Blood on the hands that never wash clean."
+                  },
+                  "lyrics": {
+                    "en": "The asphalt drinks what the bodies spill\r\nThe gutters run with what was living still\r\nNo one stops to count the fallen here\r\nNo one stops to shed a single tear\r\n\r\nThe sound of running feet\r\nThe sound of silence after\r\nThe sound of something breaking\r\nThat will not be repaired\r\n\r\nBlood in the streets\r\nBlood on the walls\r\nBlood on the hands\r\nThat never wash clean\r\n\r\nThe sirens do not come for the dead\r\nThe sirens come to count what can be saved\r\nBut nothing here is worth the oxygen\r\nAnd nothing here remembers what it was\r\n\r\nBlood in the streets\r\nBlood on the walls\r\nBlood on the hands\r\nThat never wash clean\r\n\r\nBlood in the streets\r\nBlood on the walls\r\nBlood on the hands\r\nThat never wash clean\r\n\r\nThat never wash clean\r\n\r\nThe streets are quiet now\r\nThe quiet is worse"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_blood-in-the-streets.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_blood-in-the-streets.jpg"
+                },
+                {
+                  "title": "The Last Few",
+                  "slug": "the-last-few",
+                  "duration": "03:34",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Industrial Metal",
+                    "Darkwave"
+                  ],
+                  "descricao": {
+                    "en": "They gathered in the basement. Praying to a god that stopped listening. Soon they will be none."
+                  },
+                  "lyrics": {
+                    "en": "They gathered in the basement\r\nThey whispered names of the already gone\r\nSomeone was praying to a god\r\nThat had stopped listening long ago\r\n\r\nThe walls are getting closer\r\nThe air is getting thin\r\nThe door will not hold forever\r\nThe door was never meant to win\r\n\r\nThese are the last few\r\nThe ones who held on\r\nThese are the last few\r\nAnd soon they will be none\r\n\r\nA child asked if the morning would come\r\nNo one had the heart to lie\r\nOutside the sounds were getting close\r\nInside the sounds were just goodbye\r\n\r\nThe candles burned down to nothing\r\nThe darkness became the only friend\r\nSomeone whispered a name they loved\r\nAnd the name was never spoken again\r\n\r\nThese are the last few\r\nThe ones who held on\r\nThese are the last few\r\nAnd soon they will be none\r\n\r\nThese are the last few\r\nThe ones who held on\r\nThese are the last few\r\nAnd soon they will be none\r\n\r\nSoon they will be none\r\n\r\nThe basement is quiet now\r\nThe quiet is permanent\r\n\r\nSoon they will be none"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_the-last-few.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_the-last-few.jpg"
+                },
+                {
+                  "title": "Extinction",
+                  "slug": "extinction",
+                  "duration": "04:40",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Industrial Metal",
+                    "Death Metal"
+                  ],
+                  "descricao": {
+                    "en": "This is the end of the line. No one gets out alive. The species ends without a sound."
+                  },
+                  "lyrics": {
+                    "en": "This is extinction\r\nThis is the end of the line\r\nThis is extinction\r\nNo one gets out alive\r\n\r\nThey burned the shelters one by one\r\nThey pulled the breathing from the lungs\r\nThe sky is black with what remains\r\nThe earth is silent with the slain\r\n\r\nNo one is coming to save you now\r\nNo one is coming to write this down\r\nThe history books are already ash\r\nThe future is a monument to trash\r\n\r\nThe final breath\r\nThe final sound\r\nThe final body\r\nHits the ground\r\n\r\nThis is extinction\r\nThis is the end of the line\r\nThis is extinction\r\nNo one gets out alive\r\n\r\nThis is extinction\r\nThis is the end of the line\r\nThis is extinction\r\nNo one gets out alive\r\n\r\nNo one gets out alive\r\n\r\nThe last one standing does not stand long\r\nThe last one breathing sings no song\r\nThe silence spreads across the land\r\nLike a disease without a hand\r\n\r\nThere is no memorial for the dead\r\nThere is no name that will be read\r\nThe species ends without a sound\r\nThe universe does not turn around\r\n\r\nThe final breath\r\nThe final sound\r\nThe final body\r\nHits the ground\r\n\r\nThis is extinction\r\nThis is the end of the line\r\nThis is extinction\r\nNo one gets out alive\r\n\r\nThis is extinction\r\nThis is the end of the line\r\nThis is extinction\r\nNo one gets out alive\r\n\r\nNo one gets out alive\r\n\r\nSilence\r\nNothing"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_extinction.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_extinction.jpg"
+                },
+                {
+                  "title": "No One Left",
+                  "slug": "no-one-left",
+                  "duration": "04:09",
+                  "releaseStatus": "Released",
+                  "track_genres": [
+                    "Electronic",
+                    "Rock"
+                  ],
+                  "track_subgenres": [
+                    "Industrial Metal",
+                    "Cinematic"
+                  ],
+                  "descricao": {
+                    "en": "We walked among the bodies. The work was finished. No one left to remember what was here."
+                  },
+                  "lyrics": {
+                    "en": "We walked among the bodies\r\nWe counted what was done\r\nThe work was finally finished\r\nThe victory was won\r\n\r\nThe streets are empty now\r\nThe windows hold no light\r\nThe only sound remaining\r\nIs the silence of the night\r\n\r\nNo one left to fight\r\nNo one left to run\r\nNo one left to remember\r\nWhat was here before the sun\r\n\r\nThe names are all forgotten\r\nThe faces all erased\r\nThe monuments are dust now\r\nThe memory displaced\r\n\r\nWe came we saw we conquered\r\nWe left nothing behind\r\nThe planet turns without them\r\nThe universe is blind\r\n\r\nNo one left to fight\r\nNo one left to run\r\nNo one left to remember\r\nWhat was here before the sun\r\n\r\nNo one left to fight\r\nNo one left to run\r\nNo one left to remember\r\nWhat was here before the sun\r\n\r\nNo one left\r\nNo one left"
+                  },
+                  "hasVideo": false,
+                  "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_no-one-left.mp3",
+                  "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_no-one-left.jpg"
+                }
+              ],
+              "isVisible": true,
+              "genero": [
+                "Electronic",
+                "Rock"
+              ],
+              "subgenero": [
+                "Industrial Metal",
+                "Aggressive Techno"
+              ],
+              "totalDuration": "25:30",
               "capa": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/album_x3n0_massacre.jpg"
             },
             {
@@ -5396,11 +6017,12 @@
       ],
       "subgenero": [
         "Neurofunk",
-        "Liquidfunk"
+        "Liquidfunk",
+        "Darkstep"
       ],
       "foto": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/artist_ghostline.jpg",
-      "totalAlbuns": 1,
-      "totalFaixas": 5,
+      "totalAlbuns": 2,
+      "totalFaixas": 10,
       "albuns": [
         {
           "title": "Terminal Velocity",
@@ -5555,11 +6177,127 @@
             "track_ghostline_system-link",
             "track_ghostline_burn-the-code"
           ],
-          "tracks": [],
-          "isVisible": false,
-          "genero": [],
-          "subgenero": [],
-          "totalDuration": "0:00",
+          "tracks": [
+            {
+              "title": "Crash Landing",
+              "slug": "crash-landing",
+              "duration": "05:27",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic"
+              ],
+              "track_subgenres": [
+                "Neurofunk",
+                "Industrial DnB"
+              ],
+              "descricao": {
+                "en": "(Instrumental) The heavy impact of surviving the jump. The silence after the fall."
+              },
+              "lyrics": {
+                "en": "Impact\r\nSystems down\r\nReboot\r\nStill alive\r\n\r\nThe grid is still here\r\nThe code still runs\r\nThought it would break\r\nThought it would burn\r\n\r\nBut the sun was a lie\r\nThe light was a trap\r\nLanded hard\r\nLanded wrong\r\nBut still here\r\nStill on\r\n\r\nNo time to heal\r\nNo time to rest\r\nThe signal hunts\r\nThe signal tracks\r\n\r\nStill here\r\nStill on\r\nStill running\r\n\r\nStill running"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_ghostline_crash-landing.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_ghostline_crash-landing.jpg"
+            },
+            {
+              "title": "The Fissure",
+              "slug": "the-fissure",
+              "duration": "05:00",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic"
+              ],
+              "track_subgenres": [
+                "Neurofunk",
+                "Darkstep"
+              ],
+              "descricao": {
+                "en": "A hidden crack beneath the surface. A way in or a way out, leading straight to the core."
+              },
+              "lyrics": {
+                "en": "A crack\r\nWhere no crack should be\r\nA line of light\r\nIn the perfect machine\r\n\r\nFound the fissure\r\nIn the system wall\r\nFound the way\r\nTo burn it all\r\n\r\nSomething deeper\r\nSomething raw\r\nNot the surface\r\nNot the skin\r\nThe bones of code\r\nThe root within\r\n\r\nFound the source\r\nFound the door\r\nFound what they\r\nAre hiding for\r\n\r\nNever seen this deep before\r\nNever touched the wire\r\nThe code is breathing\r\nThe code is alive\r\n\r\nFound the fissure\r\nIn the system wall\r\nFound the way\r\nTo burn it all\r\n\r\nBurn it all"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_ghostline_the-fissure.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_ghostline_the-fissure.jpg"
+            },
+            {
+              "title": "Overclock",
+              "slug": "overclock",
+              "duration": "05:09",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic"
+              ],
+              "track_subgenres": [
+                "Neurofunk",
+                "Modern DnB"
+              ],
+              "descricao": {
+                "en": "(Instrumental) The system running at maximum speed. The aggressive, glitching sound of the hunt."
+              },
+              "lyrics": {
+                "en": "They found the breach\r\nThey know the trace\r\nProtocol active\r\nBegin the chase\r\n\r\nOverclock\r\nOverdrive\r\nStay alive\r\nStay alive\r\n\r\nFaster now\r\nToo fast to think\r\nRun the limit\r\nPush the brink\r\n\r\nSystems red\r\nAll lines traced\r\nNo more room\r\nNo more space\r\n\r\nNo exit\r\nNo escape\r\nJust the chase\r\nJust the rate\r\n\r\nOverclock\r\nOverdrive\r\nStay alive\r\nStay alive\r\n\r\nOverclock\r\nOverdrive\r\nStay alive\r\nStay alive\r\n\r\nStay alive"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_ghostline_overclock.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_ghostline_overclock.jpg"
+            },
+            {
+              "title": "System Link",
+              "slug": "system-link",
+              "duration": "04:05",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic"
+              ],
+              "track_subgenres": [
+                "Liquidfunk",
+                "Neurofunk"
+              ],
+              "descricao": {
+                "en": "Connecting to the core. Not to escape, but to burn it all down. Sacrificing everything for freedom."
+              },
+              "lyrics": {
+                "en": "Connection\r\nEstablished\r\nLink to the core\r\nLink to the source\r\n\r\nLines of light\r\nFlowing through\r\nThe architecture\r\nOf the truth\r\n\r\nSystem link\r\nFeel the code\r\nSystem link\r\nTake control\r\n\r\nEvery firewall\r\nEvery gate\r\nFalling now\r\nToo late\r\n\r\nSystem link\r\nFeel the code\r\nSystem link\r\nTake control\r\n\r\nTake control"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_ghostline_system-link.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_ghostline_system-link.jpg"
+            },
+            {
+              "title": "Burn the Code",
+              "slug": "burn-the-code",
+              "duration": "04:50",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic"
+              ],
+              "track_subgenres": [
+                "Neurofunk",
+                "Darkstep"
+              ],
+              "descricao": {
+                "en": "The final choice. Setting the simulation on fire with a single decision. No fear, no regret."
+              },
+              "lyrics": {
+                "en": "Inject the payload\r\nCorrupt the stream\r\nErase the program\r\nKill the dream\r\n\r\nBurn the code\r\nWatch it fall\r\nBurn the code\r\nEnd it all\r\n\r\nThe system screams\r\nThe system fights\r\nBurning firewalls\r\nBlinding lights\r\n\r\nWorlds collapsing\r\nLayer by layer\r\nThe grid is dying\r\nThe signal fades\r\n\r\nSomething answers\r\nSomething wakes\r\nBeyond the code\r\nBeyond the gate\r\n\r\nBurn the code\r\nWatch it fall\r\nBurn the code\r\nEnd it all\r\n\r\nBurn the code\r\nWatch it fall\r\nBurn the code\r\nEnd it all\r\n\r\nBurn the code\r\nWatch it fall\r\nBurn the code\r\nEnd it all"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_ghostline_burn-the-code.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_ghostline_burn-the-code.jpg"
+            }
+          ],
+          "isVisible": true,
+          "genero": [
+            "Electronic"
+          ],
+          "subgenero": [
+            "Neurofunk",
+            "Darkstep"
+          ],
+          "totalDuration": "24:31",
           "capa": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/album_ghostline_burn-the-code.jpg"
         },
         {
@@ -6758,6 +7496,201 @@
       ]
     },
     {
+      "nome": "Overload Circuit",
+      "slug": "overload-circuit",
+      "descricao": {
+        "en": "A sonic phenomenon, not a person. It is the sound of a system receiving more information than it can process, the moment when the physical laws of reality break down after the passage of the colonizer. Entirely instrumental, it represents the collapse of logic, the distortion of the real, and the desperate, failing attempt of machines to correct themselves. This is the heaviest project in the catalog, blending industrial metalstep, slowed DnB, and breakbeat metal. It features distorted guitars, broken drums, and heavy glitches. There are no words because machines do not speak; they process, they glitch, and they die. It is the sound of the apocalypse filtered through a dying hard drive."
+      },
+      "label": "ul7r4",
+      "genero": [
+        "Electronic",
+        "Metal"
+      ],
+      "subgenero": [
+        "Instrumental",
+        "Industrial Metal"
+      ],
+      "foto": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/artist_overload-circuit.jpg",
+      "totalAlbuns": 1,
+      "totalFaixas": 6,
+      "albuns": [
+        {
+          "title": "Hard Reboot",
+          "slug": "hard-reboot",
+          "artistRef": "overload-circuit",
+          "releaseYear": "2026",
+          "descricao": {
+            "en": "The complete collapse and attempted resurrection of a system. The initial shutdown gives way to an agonizing overload of information, physical anomalies, and a violent fracture. It all falls into static, followed by an uncertain attempt to restart. The silence that follows is the only answer to the question: did the reboot work?"
+          },
+          "tracksList": [
+            "track_overload-circuit_shutting-down",
+            "track_overload-circuit_overload",
+            "track_overload-circuit_anomaly",
+            "track_overload-circuit_fracture",
+            "track_overload-circuit_collapse",
+            "track_overload-circuit_hard-reboot"
+          ],
+          "tracks": [
+            {
+              "title": "Shutting Down",
+              "slug": "shutting-down",
+              "duration": "03:58",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Metal"
+              ],
+              "track_subgenres": [
+                "Industrial Metal",
+                "Ambient",
+                "Instrumental"
+              ],
+              "descricao": {
+                "en": "The first flicker. The lights go out one by one. Not with a scream—with a whimper. And then the silence."
+              },
+              "lyrics": {
+                "en": "[Instrumental]"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_overload-circuit_shutting-down.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_overload-circuit_shutting-down.jpg"
+            },
+            {
+              "title": "Overload",
+              "slug": "overload",
+              "duration": "03:27",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Metal"
+              ],
+              "track_subgenres": [
+                "Breakbeat Metal",
+                "Industrial",
+                "Instrumental"
+              ],
+              "descricao": {
+                "en": "Too much. Too fast. The circuits burn. The machine tries to hold, and the machine breaks."
+              },
+              "lyrics": {
+                "en": "[Instrumental]"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_overload-circuit_overload.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_overload-circuit_overload.jpg"
+            },
+            {
+              "title": "Anomaly",
+              "slug": "anomaly",
+              "duration": "03:44",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Metal"
+              ],
+              "track_subgenres": [
+                "Glitch",
+                "Industrial Metal",
+                "Instrumental"
+              ],
+              "descricao": {
+                "en": "Something that should not exist. A reading that makes no sense. The system tries to process it, and fails."
+              },
+              "lyrics": {
+                "en": "[Instrumental]"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_overload-circuit_anomaly.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_overload-circuit_anomaly.jpg"
+            },
+            {
+              "title": "Fracture",
+              "slug": "fracture",
+              "duration": "02:27",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Metal"
+              ],
+              "track_subgenres": [
+                "Breakbeat Metal",
+                "Noise",
+                "Instrumental"
+              ],
+              "descricao": {
+                "en": "A crack in the metal. The sound of something breaking that was never meant to break. The pieces scatter."
+              },
+              "lyrics": {
+                "en": "[Instrumental]"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_overload-circuit_fracture.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_overload-circuit_fracture.jpg"
+            },
+            {
+              "title": "Collapse",
+              "slug": "collapse",
+              "duration": "03:28",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Metal"
+              ],
+              "track_subgenres": [
+                "Industrial Metal",
+                "Darkstep",
+                "Instrumental"
+              ],
+              "descricao": {
+                "en": "The last breath of the machine. The final pulse. Everything that was becomes static. And then nothing."
+              },
+              "lyrics": {
+                "en": "[Instrumental]"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_overload-circuit_collapse.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_overload-circuit_collapse.jpg"
+            },
+            {
+              "title": "Hard Reboot",
+              "slug": "hard-reboot",
+              "duration": "04:55",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Metal"
+              ],
+              "track_subgenres": [
+                "Slowed DnB",
+                "Industrial Metal",
+                "Instrumental"
+              ],
+              "descricao": {
+                "en": "A flicker. A spark. The system tries again. Not because it wants to, but because it was built to."
+              },
+              "lyrics": {
+                "en": "[Instrumental]"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_overload-circuit_hard-reboot.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_overload-circuit_hard-reboot.jpg"
+            }
+          ],
+          "isVisible": true,
+          "genero": [
+            "Electronic",
+            "Metal"
+          ],
+          "subgenero": [
+            "Instrumental",
+            "Industrial Metal"
+          ],
+          "totalDuration": "21:59",
+          "capa": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/album_overload-circuit_hard-reboot.jpg"
+        }
+      ]
+    },
+    {
       "nome": "RIFT",
       "slug": "rift",
       "descricao": {
@@ -7550,11 +8483,12 @@
         "Progressive Metal",
         "Alternative Metal",
         "Progressive Rock",
-        "Math Rock"
+        "Math Rock",
+        "Post-Metal"
       ],
       "foto": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/artist_trace.jpg",
-      "totalAlbuns": 3,
-      "totalFaixas": 15,
+      "totalAlbuns": 4,
+      "totalFaixas": 21,
       "albuns": [
         {
           "title": "What I Chose",
@@ -7986,11 +8920,149 @@
             "track_trace_civil-war",
             "track_trace_open-file"
           ],
-          "tracks": [],
-          "isVisible": false,
-          "genero": [],
-          "subgenero": [],
-          "totalDuration": "0:00",
+          "tracks": [
+            {
+              "title": "The Question",
+              "slug": "the-question",
+              "duration": "03:59",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Progressive Metal",
+                "Math Rock"
+              ],
+              "descricao": {
+                "en": "He is at the bottom of the excavation. The dust has settled. And the only thing he has left is the question."
+              },
+              "lyrics": {
+                "en": "Back to the ruins, back to the stones\r\nBack to the place where the unknown is known\r\nEuphoria faded, the cheering is done\r\nNow comes the work, now comes the question\r\n\r\nNot just what was here\r\nBut what happened to it\r\nNot just who lived here\r\nBut how they fell\r\n\r\nThe question turns from wonder to why\r\nThe question burns beneath the sky\r\nA city stood, a city died\r\nAnd something here won't let it hide\r\n\r\nThe walls have secrets in their cracks\r\nThe floors have stories in their tracks\r\nA civilization torn apart\r\nBy something waiting in the dark\r\n\r\nThe question turns from wonder to why\r\nThe question burns beneath the sky\r\nA city stood, a city died\r\nAnd something here won't let it hide\r\n\r\nThe search for answers has begun"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_trace_the-question.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_trace_the-question.jpg"
+            },
+            {
+              "title": "Mass Grave",
+              "slug": "mass-grave",
+              "duration": "06:09",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Post-Metal",
+                "Funeral Doom"
+              ],
+              "descricao": {
+                "en": "He stands at the edge. Looks down. Then he kneels. And he stays there for a long time. When he gets up, he does not look back."
+              },
+              "lyrics": {
+                "en": "Beneath the foundations, below the stones\r\nA deeper layer of remains and bones\r\nNot scattered, not random, not nature's design\r\nArranged in a pattern, aligned in a line\r\n\r\nSkulls too many to count in the pit\r\nLimbs intertwined in a silent submit\r\nNo markers, no names, no rites for the dead\r\nJust the weight of the earth on the words unsaid\r\n\r\nMass grave, mass grave\r\nThe silence that the dead engrave\r\nMass grave, mass grave\r\nA story that the ground won't save\r\n\r\nThe fractures match a violent end\r\nNo healing, no defense\r\nSomething struck them where they stood\r\nAnd left them in the trench\r\n\r\nMass grave, mass grave\r\nThe silence that the dead engrave\r\nMass grave, mass grave\r\nA story that the ground won't save\r\n\r\nThe ground won't save"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_trace_mass-grave.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_trace_mass-grave.jpg"
+            },
+            {
+              "title": "Official Records",
+              "slug": "official-records",
+              "duration": "05:03",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Progressive Metal",
+                "Alternative Metal"
+              ],
+              "descricao": {
+                "en": "The pages are stacked on the table. He reads them one by one. And with every page, the story becomes clearer — and more wrong."
+              },
+              "lyrics": {
+                "en": "Files recovered from the dust\r\nMemos from the months before\r\nEvacuation orders signed\r\nBut never reached the eastern shore\r\n\r\nCouncil meetings, arguments\r\nFactions forming, breaking fast\r\nSomeone warned of what would come\r\nSomeone dismissed it as the past\r\n\r\nOfficial records paint a picture\r\nOf a government that lost its way\r\nOfficial records tell a story\r\nOf a people told to stay and pray\r\n\r\nSupplies diverted to the north\r\nLeaving nothing for the south\r\nPromises of reinforcement\r\nDied upon a speaker's mouth\r\n\r\nOfficial records paint a picture\r\nOf a government that lost its way\r\nOfficial records tell a story\r\nOf a people told to stay and pray\r\n\r\nStay and pray"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_trace_official-records.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_trace_official-records.jpg"
+            },
+            {
+              "title": "Case Notes",
+              "slug": "case-notes",
+              "duration": "05:49",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Post-Metal",
+                "Alternative Metal"
+              ],
+              "descricao": {
+                "en": "He turns the page. The handwriting is tight. Hurried. He reads a line. Then another. Then he stops. And stares at the wall."
+              },
+              "lyrics": {
+                "en": "Day one, the first arrivals came\r\nBurns across the arms and face\r\nA mother holding what remained\r\nA child who could not speak the pain\r\n\r\nDay three, the beds were full\r\nThe hallway lined with makeshift care\r\nThe doctor wrote between the deaths\r\nA journal of despair\r\n\r\nThese are the hands that held the dying\r\nThese are the eyes that saw the end\r\nThese are the words of one who witnessed\r\nWhat no one should ever have to attend\r\n\r\nDay seven, nothing left to do\r\nThe water gone, the power too\r\nThe doctor wrote a final line\r\nA question that the dead define\r\n\r\nThe last page torn, the rest is ash\r\nNo name preserved, no photograph\r\nJust the record of a slow collapse\r\nJust the silence that the dying left\r\n\r\nThese are the hands that held the dying\r\nThese are the eyes that saw the end\r\nThese are the words of one who witnessed\r\nWhat no one should ever have to attend\r\n\r\nThese are the hands\r\nThese are the eyes\r\nThese are the words\r\nOf the dead\r\n\r\nThe journal ends"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_trace_case-notes.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_trace_case-notes.jpg"
+            },
+            {
+              "title": "Civil War",
+              "slug": "civil-war",
+              "duration": "04:30",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Progressive Metal",
+                "Math Rock"
+              ],
+              "descricao": {
+                "en": "The conclusion is too clean. He writes it down. Then crosses it out. It does not hold."
+              },
+              "lyrics": {
+                "en": "Evidence points to internal collapse\r\nFactions divided, the unity snaps\r\nBrothers against brothers, the oldest of wars\r\nA planet that bled from its own scars\r\n\r\nCivil war, the obvious cause\r\nCivil war, the closing of doors\r\nCivil war, the theory fits\r\nThe theory fits\r\n\r\nThe government fractured, the orders confused\r\nSupplies hoarded, the people refused\r\nA civilization that turned on itself\r\nLeft its own bodies on its own shelf\r\n\r\nCivil war, the obvious cause\r\nCivil war, the closing of doors\r\nCivil war, the theory fits\r\nThe theory fits\r\n\r\nThe medical records describe the burns\r\nBut burns that no known weapon earns\r\nThe mass grave shows a single strike\r\nNot scattered fights, not random spikes\r\n\r\nCivil war, the obvious cause\r\nCivil war, the closing of doors\r\nCivil war, the theory fits\r\nThe theory fits\r\n\r\nCivil war\r\nThe obvious cause\r\nCivil war\r\nThe closing of doors\r\n\r\nCivil war?"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_trace_civil-war.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_trace_civil-war.jpg"
+            },
+            {
+              "title": "Open File",
+              "slug": "open-file",
+              "duration": "03:44",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Progressive Rock",
+                "Post-Metal"
+              ],
+              "descricao": {
+                "en": "He closes the folder. Puts it in his bag. He knows he will not solve this. But he also knows he cannot leave it behind."
+              },
+              "lyrics": {
+                "en": "Preliminary findings sent\r\nTo the home world, to the desk\r\nEvidence of violent end\r\nA civilization put to rest\r\n\r\nThe theory holds, the theory stands\r\nA war within, internal hands\r\nThe data points, the bones, the burns\r\nA story that the ground confirms\r\n\r\nThe file is open, the case is not closed\r\nThe file is open, a question still posed\r\nThe answer is almost, the answer is near\r\nBut something is missing, something unclear\r\n\r\nA detail lingers in the dust\r\nA shadow that resists the trust\r\nThe burns, the single strike, the grave\r\nA pattern that the mind can't save\r\n\r\nThe file is open, the case is not closed\r\nThe file is open, a question still posed\r\nThe answer is almost, the answer is near\r\nBut something is missing, something unclear\r\n\r\nThe file is open"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_trace_open-file.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_trace_open-file.jpg"
+            }
+          ],
+          "isVisible": true,
+          "genero": [
+            "Rock"
+          ],
+          "subgenero": [
+            "Progressive Metal",
+            "Post-Metal"
+          ],
+          "totalDuration": "29:14",
           "capa": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/album_trace_open-file.jpg"
         },
         {
@@ -8872,11 +9944,12 @@
         "Spacesynth",
         "Industrial Metal",
         "Symphonic Metal",
-        "Darkwave"
+        "Darkwave",
+        "Aggressive Techno"
       ],
       "foto": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/artist_x3n0.jpg",
-      "totalAlbuns": 4,
-      "totalFaixas": 26,
+      "totalAlbuns": 5,
+      "totalFaixas": 33,
       "albuns": [
         {
           "title": "COLONIZE",
@@ -9615,11 +10688,180 @@
             "track_x3n0_extinction",
             "track_x3n0_no-one-left"
           ],
-          "tracks": [],
-          "isVisible": false,
-          "genero": [],
-          "subgenero": [],
-          "totalDuration": "0:00",
+          "tracks": [
+            {
+              "title": "Intro",
+              "slug": "intro",
+              "duration": "01:22",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Dark Ambient",
+                "Horror",
+                "Instrumental"
+              ],
+              "descricao": {
+                "en": "A sirene de ataque. Quatro pulsos. A guitarra sobe do vazio. O som do extermínio começando."
+              },
+              "lyrics": {
+                "en": "[Instrumental — special siren montage]"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_intro.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_intro.jpg"
+            },
+            {
+              "title": "The Hunt Begins",
+              "slug": "the-hunt-begins",
+              "duration": "05:29",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Industrial Metal",
+                "Aggressive Techno"
+              ],
+              "descricao": {
+                "en": "They marked the doors before dawn. A quiet sign no one was meant to see. The hunt begins."
+              },
+              "lyrics": {
+                "en": "They marked the doors before the morning came\r\nA quiet sign no one was meant to see\r\nThe ones who knew were already gone\r\nThe ones who stayed had nowhere left to flee\r\n\r\nThe sound of wings\r\nThe shadow on the ground\r\nThe silence before\r\nThe first is found\r\n\r\nThe hunt begins\r\nNo one escapes\r\nThe hunt begins\r\nWe are already behind you\r\n\r\nThe ones who face the light die standing\r\nThe ones who hide die tired on their knees\r\nThe ash will mix with what remains\r\nAnd no one will remember what was here\r\n\r\nThe hunt begins\r\nNo one escapes\r\nThe hunt begins\r\nWe are already behind you"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_the-hunt-begins.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_the-hunt-begins.jpg"
+            },
+            {
+              "title": "No Mercy",
+              "slug": "no-mercy",
+              "duration": "02:52",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Industrial Metal",
+                "Speed Metal"
+              ],
+              "descricao": {
+                "en": "No pause. No prayer. No pardon. No grace. The only mercy is the final sound."
+              },
+              "lyrics": {
+                "en": "They ask for mercy with their hands in the air\r\nThey ask for mercy with their backs on the ground\r\nThe only answer is the sound of steel\r\nThe only mercy is the final sound\r\n\r\nNo pause\r\nNo prayer\r\nNo pardon\r\nNo grace\r\n\r\nNo mercy for the fallen\r\nNo mercy for the weak\r\nNo mercy for the ones who thought\r\nThat mercy was for them\r\n\r\nThe children learn the lesson young\r\nThe elders learn it when they fall\r\nMercy is a word the conquered use\r\nAnd the conqueror does not know at all\r\n\r\nNo mercy for the fallen\r\nNo mercy for the weak\r\nNo mercy for the ones who thought\r\nThat mercy was for them\r\n\r\nNo mercy\r\nNo mercy"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_no-mercy.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_no-mercy.jpg"
+            },
+            {
+              "title": "Blood in the Streets",
+              "slug": "blood-in-the-streets",
+              "duration": "03:24",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Industrial Metal",
+                "Aggressive Techno"
+              ],
+              "descricao": {
+                "en": "The asphalt drinks what the bodies spill. Blood on the hands that never wash clean."
+              },
+              "lyrics": {
+                "en": "The asphalt drinks what the bodies spill\r\nThe gutters run with what was living still\r\nNo one stops to count the fallen here\r\nNo one stops to shed a single tear\r\n\r\nThe sound of running feet\r\nThe sound of silence after\r\nThe sound of something breaking\r\nThat will not be repaired\r\n\r\nBlood in the streets\r\nBlood on the walls\r\nBlood on the hands\r\nThat never wash clean\r\n\r\nThe sirens do not come for the dead\r\nThe sirens come to count what can be saved\r\nBut nothing here is worth the oxygen\r\nAnd nothing here remembers what it was\r\n\r\nBlood in the streets\r\nBlood on the walls\r\nBlood on the hands\r\nThat never wash clean\r\n\r\nBlood in the streets\r\nBlood on the walls\r\nBlood on the hands\r\nThat never wash clean\r\n\r\nThat never wash clean\r\n\r\nThe streets are quiet now\r\nThe quiet is worse"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_blood-in-the-streets.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_blood-in-the-streets.jpg"
+            },
+            {
+              "title": "The Last Few",
+              "slug": "the-last-few",
+              "duration": "03:34",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Industrial Metal",
+                "Darkwave"
+              ],
+              "descricao": {
+                "en": "They gathered in the basement. Praying to a god that stopped listening. Soon they will be none."
+              },
+              "lyrics": {
+                "en": "They gathered in the basement\r\nThey whispered names of the already gone\r\nSomeone was praying to a god\r\nThat had stopped listening long ago\r\n\r\nThe walls are getting closer\r\nThe air is getting thin\r\nThe door will not hold forever\r\nThe door was never meant to win\r\n\r\nThese are the last few\r\nThe ones who held on\r\nThese are the last few\r\nAnd soon they will be none\r\n\r\nA child asked if the morning would come\r\nNo one had the heart to lie\r\nOutside the sounds were getting close\r\nInside the sounds were just goodbye\r\n\r\nThe candles burned down to nothing\r\nThe darkness became the only friend\r\nSomeone whispered a name they loved\r\nAnd the name was never spoken again\r\n\r\nThese are the last few\r\nThe ones who held on\r\nThese are the last few\r\nAnd soon they will be none\r\n\r\nThese are the last few\r\nThe ones who held on\r\nThese are the last few\r\nAnd soon they will be none\r\n\r\nSoon they will be none\r\n\r\nThe basement is quiet now\r\nThe quiet is permanent\r\n\r\nSoon they will be none"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_the-last-few.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_the-last-few.jpg"
+            },
+            {
+              "title": "Extinction",
+              "slug": "extinction",
+              "duration": "04:40",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Industrial Metal",
+                "Death Metal"
+              ],
+              "descricao": {
+                "en": "This is the end of the line. No one gets out alive. The species ends without a sound."
+              },
+              "lyrics": {
+                "en": "This is extinction\r\nThis is the end of the line\r\nThis is extinction\r\nNo one gets out alive\r\n\r\nThey burned the shelters one by one\r\nThey pulled the breathing from the lungs\r\nThe sky is black with what remains\r\nThe earth is silent with the slain\r\n\r\nNo one is coming to save you now\r\nNo one is coming to write this down\r\nThe history books are already ash\r\nThe future is a monument to trash\r\n\r\nThe final breath\r\nThe final sound\r\nThe final body\r\nHits the ground\r\n\r\nThis is extinction\r\nThis is the end of the line\r\nThis is extinction\r\nNo one gets out alive\r\n\r\nThis is extinction\r\nThis is the end of the line\r\nThis is extinction\r\nNo one gets out alive\r\n\r\nNo one gets out alive\r\n\r\nThe last one standing does not stand long\r\nThe last one breathing sings no song\r\nThe silence spreads across the land\r\nLike a disease without a hand\r\n\r\nThere is no memorial for the dead\r\nThere is no name that will be read\r\nThe species ends without a sound\r\nThe universe does not turn around\r\n\r\nThe final breath\r\nThe final sound\r\nThe final body\r\nHits the ground\r\n\r\nThis is extinction\r\nThis is the end of the line\r\nThis is extinction\r\nNo one gets out alive\r\n\r\nThis is extinction\r\nThis is the end of the line\r\nThis is extinction\r\nNo one gets out alive\r\n\r\nNo one gets out alive\r\n\r\nSilence\r\nNothing"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_extinction.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_extinction.jpg"
+            },
+            {
+              "title": "No One Left",
+              "slug": "no-one-left",
+              "duration": "04:09",
+              "releaseStatus": "Released",
+              "track_genres": [
+                "Electronic",
+                "Rock"
+              ],
+              "track_subgenres": [
+                "Industrial Metal",
+                "Cinematic"
+              ],
+              "descricao": {
+                "en": "We walked among the bodies. The work was finished. No one left to remember what was here."
+              },
+              "lyrics": {
+                "en": "We walked among the bodies\r\nWe counted what was done\r\nThe work was finally finished\r\nThe victory was won\r\n\r\nThe streets are empty now\r\nThe windows hold no light\r\nThe only sound remaining\r\nIs the silence of the night\r\n\r\nNo one left to fight\r\nNo one left to run\r\nNo one left to remember\r\nWhat was here before the sun\r\n\r\nThe names are all forgotten\r\nThe faces all erased\r\nThe monuments are dust now\r\nThe memory displaced\r\n\r\nWe came we saw we conquered\r\nWe left nothing behind\r\nThe planet turns without them\r\nThe universe is blind\r\n\r\nNo one left to fight\r\nNo one left to run\r\nNo one left to remember\r\nWhat was here before the sun\r\n\r\nNo one left to fight\r\nNo one left to run\r\nNo one left to remember\r\nWhat was here before the sun\r\n\r\nNo one left\r\nNo one left"
+              },
+              "hasVideo": false,
+              "audio": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/audio/track_x3n0_no-one-left.mp3",
+              "imagem": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/track_x3n0_no-one-left.jpg"
+            }
+          ],
+          "isVisible": true,
+          "genero": [
+            "Electronic",
+            "Rock"
+          ],
+          "subgenero": [
+            "Industrial Metal",
+            "Aggressive Techno"
+          ],
+          "totalDuration": "25:30",
           "capa": "https://pub-9d39f9ae84344837a517f2dfdde5f23b.r2.dev/image/album_x3n0_massacre.jpg"
         },
         {
