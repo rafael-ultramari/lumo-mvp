@@ -34,18 +34,26 @@ const hasLyrics =
   track.lyrics.en.trim() !== '' &&
   track.lyrics.en !== '[Instrumental]';
 
-const queue = album.tracks.map(t => ({
-  url: t.audio,
-  title: t.title,
+const queue = [{
+  url: track.audio,
+  title: track.title,
   artist: artista.nome,
-  cover: album.capa
-}));
+  cover: track.imagem || album.capa,
+  albumCover: album.capa
+}];
 
 const queueJson = JSON.stringify(queue);
 const trackIndex = album.tracks.findIndex(t => t.slug === track.slug);
 ---
 
-<BaseLayout title={`${track.title} - ${artista.nome}`} theme="home" lang="en">
+<BaseLayout
+  title={`${track.title} - ${artista.nome}`}
+  description={track.descricao?.en || `${track.title} by ${artista.nome}`}
+  ogImage={trackImage}
+  ogType="music.song"
+  theme="home"
+  lang="en"
+>
 
   <div class="album-hero-container">
 
@@ -163,7 +171,9 @@ const trackIndex = album.tracks.findIndex(t => t.slug === track.slug);
                 <span class="meta-item">{track.duration}</span>
                 <span class="meta-sep">|</span>
                 <span class="meta-item">{track.track_genres.join(' · ')}</span>
-                <span class="meta-sep">|</span>
+              </div>
+
+              <div class="album-meta-row">
                 <span class="meta-item">{track.track_subgenres.join(' · ')}</span>
               </div>
 

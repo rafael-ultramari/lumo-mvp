@@ -159,16 +159,98 @@
     return arr;
   }
 
-  function playTrackByIndex(index) {
+  function updateMediaSession(track) {
+    if (
+      !('mediaSession' in navigator) ||
+      typeof MediaMetadata === 'undefined'
+    ) {
+      return;
+    }
+
+    const metadata = navigator.mediaSession.metadata;
+
+    if (metadata) {
+      metadata.title = track.title;
+      metadata.artist = track.artist;
+      metadata.artwork = track.cover
+        ? [{ src: track.cover }]
+        : [];
+    } else {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: track.title,
+        artist: track.artist,
+        artwork: track.cover
+          ? [{ src: track.cover }]
+          : []
+      });
+    }
+  }
+
+  function updateMediaSessionPlaybackState(state) {
+    if (!('mediaSession' in navigator)) return;
+
+    try {
+      navigator.mediaSession.playbackState = state;
+    } catch (error) {
+      // Estado não suportado pelo navegador.
+    }
+  }
+
+  function playTrackByIndex(index, autoplay = true) {
     const p = window.lumoPlayer;
     if (index < 0 || index >= p.activeQueue.length) return;
     
     const track = p.activeQueue[index];
     p.currentIndex = index;
-    
-    if (p.currentUrl === track.url && p.sound && p.isPlaying) return;
+
+    // Atualiza a identificação visual da faixa e da playlist.
+    const el = getElements();
+
+    if (el.playerTitle) el.playerTitle.textContent = track.title;
+    if (el.playerArtist) el.playerArtist.textContent = track.artist;
+    if (el.playerCover) {
+      const trackCover = track.cover;
+      const albumCover = track.albumCover;
+
+      el.playerCover.onerror = () => {
+        if (albumCover && trackCover !== albumCover) {
+          el.playerCover.onerror = null;
+          el.playerCover.src = albumCover;
+        }
+      };
+
+      el.playerCover.src = trackCover;
+    }
+
+    if (el.playerCover) {
+      const trackCover = track.cover;
+      const albumCover = track.albumCover;
+
+      el.playerCover.onerror = () => {
+        if (albumCover && trackCover !== albumCover) {
+          el.playerCover.onerror = null;
+          el.playerCover.src = albumCover;
+        }
+      };
+
+      el.playerCover.src = trackCover;
+    }
+
+    if (el.playerDiv) el.playerDiv.classList.remove('hidden');
+
+    updateMediaSession(track);
+
+    if (p.currentUrl === track.url && p.sound && p.isPlaying) {
+      updateUI();
+      return;
+    }
+
     if (p.currentUrl === track.url && p.sound && !p.isPlaying) {
-      p.sound.play();
+      if (autoplay) {
+        p.sound.play();
+      } else {
+        p.sound.seek(0);
+      }
       return;
     }
 
@@ -181,20 +263,29 @@
       p.animationFrame = null;
     }
 
-    const el = getElements();
-    if (el.playerTitle) el.playerTitle.textContent = track.title;
-    if (el.playerArtist) el.playerArtist.textContent = track.artist;
-    if (el.playerCover) el.playerCover.src = track.cover;
-    if (el.playerDiv) el.playerDiv.classList.remove('hidden');
-
     p.currentUrl = track.url;
     p.sound = new Howl({
       src: [track.url],
       html5: true,
-      onplay: () => { p.isPlaying = true; updateUI(); startProgressLoop(); },
-      onpause: () => { p.isPlaying = false; updateUI(); if (p.animationFrame) cancelAnimationFrame(p.animationFrame); },
+      onplay: () => {
+        p.isPlaying = true;
+        updateMediaSessionPlaybackState('playing');
+        updateUI();
+        startProgressLoop();
+      },
+
+      onpause: () => {
+        p.isPlaying = false;
+        updateMediaSessionPlaybackState('paused');
+        updateUI();
+
+        if (p.animationFrame) {
+          cancelAnimationFrame(p.animationFrame);
+        }
+      },
       onend: () => {
         p.isPlaying = false;
+        updateMediaSessionPlaybackState('paused');
         updateUI();
         if (p.animationFrame) cancelAnimationFrame(p.animationFrame);
         if (el.progressBar) el.progressBar.value = '0';
@@ -202,6 +293,11 @@
         
         if (p.repeatMode === 'one') {
           playTrackByIndex(p.currentIndex);
+        } else if (
+          p.repeatMode === 'none' &&
+          p.currentIndex === p.activeQueue.length - 1
+        ) {
+          playTrackByIndex(0, false);
         } else {
           handleNext();
         }
@@ -209,7 +305,14 @@
       onload: () => { if (el.timeTotal && p.sound) el.timeTotal.textContent = p.formatTime(p.sound.duration()); }
     });
 
-    p.sound.play();
+    if (autoplay) {
+      p.sound.play();
+    } else {
+      p.isPlaying = false;
+      if (el.progressBar) el.progressBar.value = '0';
+      if (el.timeCurrent) el.timeCurrent.textContent = '0:00';
+      updateUI();
+    }
   }
 
   function handleNext() {
@@ -234,6 +337,35 @@
       else prevIndex = 0;
     }
     playTrackByIndex(prevIndex);
+  }
+
+  function setupMediaSessionActions() {
+    if (!('mediaSession' in navigator)) return;
+
+    const p = window.lumoPlayer;
+
+    const actions = {
+      play: () => {
+        if (p.sound && !p.sound.playing()) {
+          p.sound.play();
+        }
+      },
+      pause: () => {
+        if (p.sound && p.sound.playing()) {
+          p.sound.pause();
+        }
+      },
+      previoustrack: () => handlePrev(),
+      nexttrack: () => handleNext()
+    };
+
+    Object.entries(actions).forEach(([action, handler]) => {
+      try {
+        navigator.mediaSession.setActionHandler(action, handler);
+      } catch (error) {
+        // Ação não suportada pelo navegador.
+      }
+    });
   }
 
   function handlePlayerShuffle() {
@@ -270,12 +402,42 @@
   function handlePlayTrackEvent(e) {
     const { url, title, artist, cover, queue, index, isShuffle } = e.detail;
     const p = window.lumoPlayer;
-    
+
     if (queue && Array.isArray(queue)) {
-      p.originalQueue = queue;
-      p.activeQueue = [...p.originalQueue];
-      p.currentIndex = index !== undefined ? index : p.originalQueue.findIndex(t => t.url === url);
+      // Preserva sempre a fila original recebida.
+      p.originalQueue = [...queue];
+
+      // Identifica a faixa inicial.
+      let selectedIndex = Number.isInteger(index) ? index : -1;
+
+      if (
+        selectedIndex < 0 ||
+        selectedIndex >= p.originalQueue.length
+      ) {
+        selectedIndex = p.originalQueue.findIndex(
+          track => track.url === url
+        );
+      }
+
+      if (selectedIndex < 0) selectedIndex = 0;
+
       p.shuffle = isShuffle === true;
+
+      if (p.shuffle) {
+        // Mantém a faixa escolhida em primeiro lugar.
+        const remainingTracks = [...p.originalQueue];
+        const [selectedTrack] = remainingTracks.splice(selectedIndex, 1);
+
+        p.activeQueue = [
+          selectedTrack,
+          ...shuffleArray(remainingTracks)
+        ];
+
+        p.currentIndex = 0;
+      } else {
+        p.activeQueue = [...p.originalQueue];
+        p.currentIndex = selectedIndex;
+      }
     } else {
       p.originalQueue = [{ url, title, artist, cover }];
       p.currentIndex = 0;
@@ -346,6 +508,8 @@
     document.addEventListener('playTrack', handlePlayTrackEvent);
     window.lumoPlayer.listenerAttached = true;
   }
+
+  setupMediaSessionActions();
 
   document.addEventListener('astro:page-load', () => {
     const p = window.lumoPlayer;

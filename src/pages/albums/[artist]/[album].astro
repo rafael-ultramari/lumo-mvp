@@ -40,7 +40,14 @@ const queue = album.tracks.map((track) => ({
 const queueJson = JSON.stringify(queue);
 ---
 
-<BaseLayout title={album.title} theme="home" lang="en">
+<BaseLayout
+  title={album.title}
+  description={album.descricao?.en || `${album.title} by ${artista.nome}`}
+  ogImage={album.capa}
+  ogType="music.album"
+  theme="home"
+  lang="en"
+>
 
   <div class="album-hero-container">
 
@@ -586,26 +593,17 @@ const queueJson = JSON.stringify(queue);
 
         if (!queue.length) return;
 
-        const shuffled = [...queue];
-
-        for (let i = shuffled.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-
-          [shuffled[i], shuffled[j]] = [
-            shuffled[j],
-            shuffled[i]
-          ];
-        }
-
-        const randomTrack = shuffled[0];
+        // Escolhe uma faixa inicial, mantendo a fila original.
+        const randomIndex = Math.floor(Math.random() * queue.length);
+        const randomTrack = queue[randomIndex];
 
         playTrack(
           randomTrack.url,
           randomTrack.title,
           randomTrack.artist,
           randomTrack.cover,
-          shuffled,
-          0,
+          queue,
+          randomIndex,
           true
         );
       };
